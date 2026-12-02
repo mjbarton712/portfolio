@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:07:36.300Z",
+  "generatedAt": "2026-12-02T04:15:32.127Z",
   "user": {
     "login": "mjbarton712",
     "name": "Matt Barton",
@@ -11,20 +11,20 @@
     "publicRepos": 17,
     "privateRepos": 33,
     "totalStars": 5,
-    "totalCommits": 1069,
+    "totalCommits": 1086,
     "firstYear": 2019,
     "languages": [
       {
         "name": "TypeScript",
-        "size": 7414776
+        "size": 7504538
       },
       {
         "name": "JavaScript",
-        "size": 1809179
+        "size": 1874595
       },
       {
         "name": "CSS",
-        "size": 390708
+        "size": 392155
       },
       {
         "name": "HTML",
@@ -36,15 +36,15 @@
       },
       {
         "name": "HCL",
-        "size": 76913
+        "size": 77468
+      },
+      {
+        "name": "Shell",
+        "size": 29687
       },
       {
         "name": "Swift",
         "size": 26978
-      },
-      {
-        "name": "Shell",
-        "size": 26117
       },
       {
         "name": "Java",
@@ -85,10 +85,12 @@
       ],
       "active": [
         "culinary-card",
+        "mortgage-rate-checker",
+        "ping-autoshop",
+        "austin-auto",
         "portfolio",
         "starlight-karaoke",
         "mac-storage",
-        "austin-auto",
         "simple-strands",
         "cinnamoon",
         "ris",
@@ -102,19 +104,18 @@
         "apartment-search",
         "purpose-forecast",
         "asl-guide",
-        "mortgage-rate-checker",
         "blessings",
-        "ping-autoshop",
         "job-bracket",
         "rooted-labs-llc",
         "heidi-tutoring"
       ],
-      "commits": 355
+      "commits": 357
     },
     {
       "year": 2025,
       "created": [
         "culinary-card",
+        "mortgage-rate-checker",
         "christmas-nativity-game",
         "breadswater-threads-bloom",
         "web-alchemy-build",
@@ -126,7 +127,6 @@
         "trueframe-sm",
         "trueframe-yu",
         "trueframe",
-        "mortgage-rate-checker",
         "yellowfield",
         "blessings",
         "job-bracket",
@@ -135,6 +135,8 @@
         "daytrade"
       ],
       "active": [
+        "mortgage-rate-checker",
+        "ping-autoshop",
         "austin-auto",
         "christmas-nativity-game",
         "retro-time-machine",
@@ -148,11 +150,9 @@
         "trueframe-sm",
         "trueframe-yu",
         "trueframe",
-        "mortgage-rate-checker",
         "codex",
         "yellowfield",
         "blessings",
-        "ping-autoshop",
         "job-bracket",
         "test-scala",
         "domingoh",
@@ -163,13 +163,13 @@
     {
       "year": 2024,
       "created": [
-        "austin-auto",
-        "ping-autoshop"
+        "ping-autoshop",
+        "austin-auto"
       ],
       "active": [
+        "ping-autoshop",
         "austin-auto",
-        "codex",
-        "ping-autoshop"
+        "codex"
       ],
       "commits": 59
     },
@@ -233,12 +233,27 @@
     {
       "type": "updated",
       "repo": "culinary-card",
-      "at": "2026-11-30T16:30:40Z"
+      "at": "2026-12-02T03:11:28Z"
+    },
+    {
+      "type": "updated",
+      "repo": "mortgage-rate-checker",
+      "at": "2026-12-01T14:18:29Z"
+    },
+    {
+      "type": "updated",
+      "repo": "ping-autoshop",
+      "at": "2026-12-01T13:08:19Z"
+    },
+    {
+      "type": "updated",
+      "repo": "austin-auto",
+      "at": "2026-12-01T04:42:58Z"
     },
     {
       "type": "updated",
       "repo": "portfolio",
-      "at": "2026-11-29T16:09:03Z"
+      "at": "2026-11-30T20:07:37Z"
     }
   ],
   "repos": [
@@ -254,9 +269,9 @@
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "diskKb": 110093,
+      "diskKb": 111010,
       "createdAt": "2025-11-05T02:14:23Z",
-      "pushedAt": "2026-11-30T16:30:40Z",
+      "pushedAt": "2026-12-02T03:11:28Z",
       "updatedAt": "2026-11-10T21:31:04Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -266,14 +281,14 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 3271280,
+          "size": 3361042,
           "pct": 65
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 1625923,
-          "pct": 32
+          "size": 1691339,
+          "pct": 33
         },
         {
           "name": "Swift",
@@ -290,19 +305,19 @@
         {
           "name": "CSS",
           "color": "#663399",
-          "size": 20452,
-          "pct": 0
-        },
-        {
-          "name": "HCL",
-          "color": "#844FBA",
-          "size": 18526,
+          "size": 21899,
           "pct": 0
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "size": 18227,
+          "size": 21797,
+          "pct": 0
+        },
+        {
+          "name": "HCL",
+          "color": "#844FBA",
+          "size": 19081,
           "pct": 0
         },
         {
@@ -313,12 +328,13 @@
         }
       ],
       "topics": [],
-      "commitTotal": 407,
+      "commitTotal": 421,
       "commitsByMonth": {
-        "2026-11": 100
+        "2026-12": 11,
+        "2026-11": 89
       },
-      "firstCommit": "2026-11-09T19:05:42Z",
-      "lastCommit": "2026-11-30T16:30:39Z"
+      "firstCommit": "2026-11-13T00:24:09Z",
+      "lastCommit": "2026-12-02T03:11:28Z"
     },
     {
       "name": "austin-auto",
@@ -332,9 +348,9 @@
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "diskKb": 1250,
+      "diskKb": 926,
       "createdAt": "2024-09-14T19:12:47Z",
-      "pushedAt": "2026-11-06T21:01:41Z",
+      "pushedAt": "2026-12-01T04:42:58Z",
       "updatedAt": "2026-11-06T21:01:44Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -617,6 +633,120 @@
       "lastCommit": "2026-10-22T04:31:33Z"
     },
     {
+      "name": "mortgage-rate-checker",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Checks current mortgage interest rate for 30 year mortgage from FRED each week, and sends a Telegram to a bot if the percentage is lower than a given threshold",
+      "url": "https://github.com/mjbarton712/mortgage-rate-checker",
+      "homepage": null,
+      "private": false,
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "diskKb": 44,
+      "createdAt": "2025-03-23T16:14:14Z",
+      "pushedAt": "2026-12-01T14:18:29Z",
+      "updatedAt": "2026-11-01T04:27:11Z",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 2103,
+          "pct": 100
+        }
+      ],
+      "topics": [],
+      "commitTotal": 54,
+      "commitsByMonth": {
+        "2026-12": 1,
+        "2026-11": 1,
+        "2026-10": 1,
+        "2026-09": 1,
+        "2026-08": 1,
+        "2026-07": 1,
+        "2026-06": 1,
+        "2026-05": 1,
+        "2026-04": 1,
+        "2026-03": 1,
+        "2026-02": 1,
+        "2026-01": 1,
+        "2025-12": 1,
+        "2025-11": 1,
+        "2025-10": 1,
+        "2025-09": 1,
+        "2025-08": 1,
+        "2025-07": 1,
+        "2025-06": 1,
+        "2025-05": 1,
+        "2025-04": 4,
+        "2025-03": 30
+      },
+      "firstCommit": "2025-03-23T16:14:14Z",
+      "lastCommit": "2026-12-01T14:18:28Z"
+    },
+    {
+      "name": "ping-autoshop",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Ping autoshop database in supabase to prevent it from pausing",
+      "url": "https://github.com/mjbarton712/ping-autoshop",
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 26,
+      "createdAt": "2024-12-24T04:15:46Z",
+      "pushedAt": "2026-12-01T13:08:19Z",
+      "updatedAt": "2026-11-06T20:05:43Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1808,
+          "pct": 100
+        }
+      ],
+      "topics": [],
+      "commitTotal": 38,
+      "commitsByMonth": {
+        "2026-12": 1,
+        "2026-11": 2,
+        "2026-10": 1,
+        "2026-09": 1,
+        "2026-08": 1,
+        "2026-07": 1,
+        "2026-06": 1,
+        "2026-05": 3,
+        "2026-04": 1,
+        "2026-03": 1,
+        "2026-02": 1,
+        "2026-01": 1,
+        "2025-12": 1,
+        "2025-11": 1,
+        "2025-10": 3,
+        "2025-09": 1,
+        "2025-08": 1,
+        "2025-07": 1,
+        "2025-06": 1,
+        "2025-05": 1,
+        "2025-04": 2,
+        "2024-12": 11
+      },
+      "firstCommit": "2024-12-24T04:15:47Z",
+      "lastCommit": "2026-12-01T13:08:18Z"
+    },
+    {
       "name": "portfolio",
       "featured": false,
       "emoji": null,
@@ -628,9 +758,9 @@
       "archived": false,
       "stars": 0,
       "forks": 0,
-      "diskKb": 200,
+      "diskKb": 201,
       "createdAt": "2026-07-25T12:59:53Z",
-      "pushedAt": "2026-11-29T16:09:03Z",
+      "pushedAt": "2026-11-30T20:07:37Z",
       "updatedAt": "2026-11-12T16:54:49Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -657,15 +787,15 @@
         }
       ],
       "topics": [],
-      "commitTotal": 128,
+      "commitTotal": 129,
       "commitsByMonth": {
-        "2026-11": 29,
+        "2026-11": 30,
         "2026-10": 26,
         "2026-09": 30,
-        "2026-08": 15
+        "2026-08": 14
       },
-      "firstCommit": "2026-08-16T07:16:52Z",
-      "lastCommit": "2026-11-29T16:09:03Z"
+      "firstCommit": "2026-08-17T07:26:19Z",
+      "lastCommit": "2026-11-30T20:07:36Z"
     },
     {
       "name": "starlight-karaoke",
@@ -1839,62 +1969,6 @@
       "lastCommit": "2025-06-28T03:15:43Z"
     },
     {
-      "name": "mortgage-rate-checker",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Checks current mortgage interest rate for 30 year mortgage from FRED each week, and sends a Telegram to a bot if the percentage is lower than a given threshold",
-      "url": "https://github.com/mjbarton712/mortgage-rate-checker",
-      "homepage": null,
-      "private": false,
-      "archived": false,
-      "stars": 1,
-      "forks": 0,
-      "diskKb": 44,
-      "createdAt": "2025-03-23T16:14:14Z",
-      "pushedAt": "2026-11-06T20:08:36Z",
-      "updatedAt": "2026-11-01T04:27:11Z",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 2103,
-          "pct": 100
-        }
-      ],
-      "topics": [],
-      "commitTotal": 53,
-      "commitsByMonth": {
-        "2026-11": 1,
-        "2026-10": 1,
-        "2026-09": 1,
-        "2026-08": 1,
-        "2026-07": 1,
-        "2026-06": 1,
-        "2026-05": 1,
-        "2026-04": 1,
-        "2026-03": 1,
-        "2026-02": 1,
-        "2026-01": 1,
-        "2025-12": 1,
-        "2025-11": 1,
-        "2025-10": 1,
-        "2025-09": 1,
-        "2025-08": 1,
-        "2025-07": 1,
-        "2025-06": 1,
-        "2025-05": 1,
-        "2025-04": 4,
-        "2025-03": 30
-      },
-      "firstCommit": "2025-03-23T16:14:14Z",
-      "lastCommit": "2026-11-01T04:27:06Z"
-    },
-    {
       "name": "codex",
       "featured": false,
       "emoji": null,
@@ -2088,62 +2162,6 @@
       },
       "firstCommit": "2025-10-25T03:46:31Z",
       "lastCommit": "2026-11-05T00:02:55Z"
-    },
-    {
-      "name": "ping-autoshop",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Ping autoshop database in supabase to prevent it from pausing",
-      "url": "https://github.com/mjbarton712/ping-autoshop",
-      "homepage": null,
-      "private": true,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 25,
-      "createdAt": "2024-12-24T04:15:46Z",
-      "pushedAt": "2026-11-06T20:06:29Z",
-      "updatedAt": "2026-11-06T20:05:43Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 1808,
-          "pct": 100
-        }
-      ],
-      "topics": [],
-      "commitTotal": 37,
-      "commitsByMonth": {
-        "2026-11": 2,
-        "2026-10": 1,
-        "2026-09": 1,
-        "2026-08": 1,
-        "2026-07": 1,
-        "2026-06": 1,
-        "2026-05": 3,
-        "2026-04": 1,
-        "2026-03": 1,
-        "2026-02": 1,
-        "2026-01": 1,
-        "2025-12": 1,
-        "2025-11": 1,
-        "2025-10": 3,
-        "2025-09": 1,
-        "2025-08": 1,
-        "2025-07": 1,
-        "2025-06": 1,
-        "2025-05": 1,
-        "2025-04": 2,
-        "2024-12": 11
-      },
-      "firstCommit": "2024-12-24T04:15:47Z",
-      "lastCommit": "2026-11-06T20:05:37Z"
     },
     {
       "name": "job-bracket",
