@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:15:32.127Z",
+  "generatedAt": "2026-12-03T08:53:09.011Z",
   "user": {
     "login": "mjbarton712",
     "name": "Matt Barton",
@@ -11,16 +11,16 @@
     "publicRepos": 17,
     "privateRepos": 33,
     "totalStars": 5,
-    "totalCommits": 1086,
+    "totalCommits": 1088,
     "firstYear": 2019,
     "languages": [
       {
         "name": "TypeScript",
-        "size": 7504538
+        "size": 7504912
       },
       {
         "name": "JavaScript",
-        "size": 1874595
+        "size": 1898042
       },
       {
         "name": "CSS",
@@ -85,10 +85,10 @@
       ],
       "active": [
         "culinary-card",
+        "portfolio",
         "mortgage-rate-checker",
         "ping-autoshop",
         "austin-auto",
-        "portfolio",
         "starlight-karaoke",
         "mac-storage",
         "simple-strands",
@@ -233,27 +233,12 @@
     {
       "type": "updated",
       "repo": "culinary-card",
-      "at": "2026-12-02T03:11:28Z"
-    },
-    {
-      "type": "updated",
-      "repo": "mortgage-rate-checker",
-      "at": "2026-12-01T14:18:29Z"
-    },
-    {
-      "type": "updated",
-      "repo": "ping-autoshop",
-      "at": "2026-12-01T13:08:19Z"
-    },
-    {
-      "type": "updated",
-      "repo": "austin-auto",
-      "at": "2026-12-01T04:42:58Z"
+      "at": "2026-12-02T05:03:39Z"
     },
     {
       "type": "updated",
       "repo": "portfolio",
-      "at": "2026-11-30T20:07:37Z"
+      "at": "2026-12-02T04:15:33Z"
     }
   ],
   "repos": [
@@ -269,9 +254,9 @@
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "diskKb": 111010,
+      "diskKb": 111019,
       "createdAt": "2025-11-05T02:14:23Z",
-      "pushedAt": "2026-12-02T03:11:28Z",
+      "pushedAt": "2026-12-02T05:03:39Z",
       "updatedAt": "2026-11-10T21:31:04Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -281,13 +266,13 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 3361042,
+          "size": 3361416,
           "pct": 65
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 1691339,
+          "size": 1714786,
           "pct": 33
         },
         {
@@ -328,13 +313,13 @@
         }
       ],
       "topics": [],
-      "commitTotal": 421,
+      "commitTotal": 422,
       "commitsByMonth": {
-        "2026-12": 11,
-        "2026-11": 89
+        "2026-12": 12,
+        "2026-11": 88
       },
-      "firstCommit": "2026-11-13T00:24:09Z",
-      "lastCommit": "2026-12-02T03:11:28Z"
+      "firstCommit": "2026-11-13T20:18:08Z",
+      "lastCommit": "2026-12-02T05:03:36Z"
     },
     {
       "name": "austin-auto",
@@ -633,6 +618,58 @@
       "lastCommit": "2026-10-22T04:31:33Z"
     },
     {
+      "name": "portfolio",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Living, auto-synced portfolio — animated timeline of everything I've built, straight from GitHub",
+      "url": "https://github.com/mjbarton712/portfolio",
+      "homepage": null,
+      "private": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 202,
+      "createdAt": "2026-07-25T12:59:53Z",
+      "pushedAt": "2026-12-02T04:15:33Z",
+      "updatedAt": "2026-11-12T16:54:49Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 22754,
+          "pct": 66
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 9549,
+          "pct": 28
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 2184,
+          "pct": 6
+        }
+      ],
+      "topics": [],
+      "commitTotal": 130,
+      "commitsByMonth": {
+        "2026-12": 1,
+        "2026-11": 30,
+        "2026-10": 26,
+        "2026-09": 30,
+        "2026-08": 13
+      },
+      "firstCommit": "2026-08-18T07:20:11Z",
+      "lastCommit": "2026-12-02T04:15:32Z"
+    },
+    {
       "name": "mortgage-rate-checker",
       "featured": false,
       "emoji": null,
@@ -745,57 +782,6 @@
       },
       "firstCommit": "2024-12-24T04:15:47Z",
       "lastCommit": "2026-12-01T13:08:18Z"
-    },
-    {
-      "name": "portfolio",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Living, auto-synced portfolio — animated timeline of everything I've built, straight from GitHub",
-      "url": "https://github.com/mjbarton712/portfolio",
-      "homepage": null,
-      "private": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 201,
-      "createdAt": "2026-07-25T12:59:53Z",
-      "pushedAt": "2026-11-30T20:07:37Z",
-      "updatedAt": "2026-11-12T16:54:49Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 22754,
-          "pct": 66
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 9549,
-          "pct": 28
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 2184,
-          "pct": 6
-        }
-      ],
-      "topics": [],
-      "commitTotal": 129,
-      "commitsByMonth": {
-        "2026-11": 30,
-        "2026-10": 26,
-        "2026-09": 30,
-        "2026-08": 14
-      },
-      "firstCommit": "2026-08-17T07:26:19Z",
-      "lastCommit": "2026-11-30T20:07:36Z"
     },
     {
       "name": "starlight-karaoke",
