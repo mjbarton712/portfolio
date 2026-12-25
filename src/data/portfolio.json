@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:45:29.962Z",
+  "generatedAt": "2026-12-25T14:38:37.600Z",
   "user": {
     "login": "mjbarton712",
     "name": "Matt Barton",
@@ -11,24 +11,24 @@
     "publicRepos": 17,
     "privateRepos": 34,
     "totalStars": 5,
-    "totalCommits": 1171,
+    "totalCommits": 1175,
     "firstYear": 2019,
     "languages": [
       {
         "name": "TypeScript",
-        "size": 7795602
+        "size": 7921496
       },
       {
         "name": "JavaScript",
-        "size": 2168327
+        "size": 2170633
       },
       {
         "name": "CSS",
-        "size": 394844
+        "size": 409462
       },
       {
         "name": "HTML",
-        "size": 324408
+        "size": 329856
       },
       {
         "name": "Python",
@@ -64,8 +64,8 @@
     {
       "year": 2026,
       "created": [
-        "storybook-studio",
         "portfolio",
+        "storybook-studio",
         "starlight-karaoke",
         "mac-storage",
         "simple-strands",
@@ -85,8 +85,9 @@
         "heidi-tutoring"
       ],
       "active": [
-        "storybook-studio",
+        "christmas-nativity-game",
         "portfolio",
+        "storybook-studio",
         "culinary-card",
         "mortgage-rate-checker",
         "ping-autoshop",
@@ -111,14 +112,14 @@
         "rooted-labs-llc",
         "heidi-tutoring"
       ],
-      "commits": 358
+      "commits": 361
     },
     {
       "year": 2025,
       "created": [
+        "christmas-nativity-game",
         "culinary-card",
         "mortgage-rate-checker",
-        "christmas-nativity-game",
         "breadswater-threads-bloom",
         "web-alchemy-build",
         "chatleaf-cache",
@@ -137,10 +138,10 @@
         "daytrade"
       ],
       "active": [
+        "christmas-nativity-game",
         "mortgage-rate-checker",
         "ping-autoshop",
         "austin-auto",
-        "christmas-nativity-game",
         "retro-time-machine",
         "breadswater-threads-bloom",
         "web-alchemy-build",
@@ -233,17 +234,72 @@
   ],
   "changelog": [
     {
-      "type": "new-repo",
-      "repo": "storybook-studio",
-      "at": "2026-12-24T04:39:53Z"
+      "type": "updated",
+      "repo": "christmas-nativity-game",
+      "at": "2026-12-25T06:58:33Z"
     },
     {
       "type": "updated",
       "repo": "portfolio",
-      "at": "2026-12-23T14:45:00Z"
+      "at": "2026-12-24T14:45:31Z"
     }
   ],
   "repos": [
+    {
+      "name": "christmas-nativity-game",
+      "featured": true,
+      "emoji": "🎄",
+      "tagline": "A full 3D educational game — explore the nativity story from multiple perspectives in Three.js.",
+      "description": "🎄 A beautiful 3D interactive educational game about the birth of Jesus, told from multiple perspectives - Mary, Joseph, the Innkeeper, Shepherds, and Wise Men",
+      "url": "https://github.com/mjbarton712/christmas-nativity-game",
+      "homepage": "https://christmas-nativity-game.vercel.app",
+      "private": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 709,
+      "createdAt": "2025-12-26T05:05:06Z",
+      "pushedAt": "2026-12-25T06:58:33Z",
+      "updatedAt": "2025-12-26T06:49:45Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 242165,
+          "pct": 91
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 14618,
+          "pct": 5
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 7581,
+          "pct": 3
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 2306,
+          "pct": 1
+        }
+      ],
+      "topics": [],
+      "commitTotal": 8,
+      "commitsByMonth": {
+        "2026-12": 3,
+        "2025-12": 5
+      },
+      "firstCommit": "2025-12-26T05:05:16Z",
+      "lastCommit": "2026-12-25T06:58:29Z"
+    },
     {
       "name": "culinary-card",
       "featured": true,
@@ -387,48 +443,6 @@
       },
       "firstCommit": "2024-09-14T19:12:48Z",
       "lastCommit": "2026-11-06T21:01:39Z"
-    },
-    {
-      "name": "christmas-nativity-game",
-      "featured": true,
-      "emoji": "🎄",
-      "tagline": "A full 3D educational game — explore the nativity story from multiple perspectives in Three.js.",
-      "description": "🎄 A beautiful 3D interactive educational game about the birth of Jesus, told from multiple perspectives - Mary, Joseph, the Innkeeper, Shepherds, and Wise Men",
-      "url": "https://github.com/mjbarton712/christmas-nativity-game",
-      "homepage": "https://christmas-nativity-game.vercel.app",
-      "private": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 55,
-      "createdAt": "2025-12-26T05:05:06Z",
-      "pushedAt": "2026-11-06T20:14:52Z",
-      "updatedAt": "2025-12-26T06:49:45Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 116271,
-          "pct": 98
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "size": 2133,
-          "pct": 2
-        }
-      ],
-      "topics": [],
-      "commitTotal": 5,
-      "commitsByMonth": {
-        "2025-12": 5
-      },
-      "firstCommit": "2025-12-26T05:05:16Z",
-      "lastCommit": "2025-12-26T06:49:39Z"
     },
     {
       "name": "simple-strands",
@@ -620,32 +634,6 @@
       "lastCommit": "2026-10-22T04:31:33Z"
     },
     {
-      "name": "storybook-studio",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Art-direct, preview and print illustrated books",
-      "url": "https://github.com/mjbarton712/storybook-studio",
-      "homepage": null,
-      "private": true,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 2,
-      "createdAt": "2026-12-24T04:39:53Z",
-      "pushedAt": "2026-12-24T04:41:55Z",
-      "updatedAt": "2026-12-24T04:39:55Z",
-      "primaryLanguage": null,
-      "languages": [],
-      "topics": [],
-      "commitTotal": 1,
-      "commitsByMonth": {
-        "2026-12": 1
-      },
-      "firstCommit": "2026-12-24T04:39:52Z",
-      "lastCommit": "2026-12-24T04:39:52Z"
-    },
-    {
       "name": "portfolio",
       "featured": false,
       "emoji": null,
@@ -657,9 +645,9 @@
       "archived": false,
       "stars": 0,
       "forks": 0,
-      "diskKb": 223,
+      "diskKb": 224,
       "createdAt": "2026-07-25T12:59:53Z",
-      "pushedAt": "2026-12-23T14:45:00Z",
+      "pushedAt": "2026-12-24T14:45:31Z",
       "updatedAt": "2026-11-12T16:54:49Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -686,15 +674,41 @@
         }
       ],
       "topics": [],
-      "commitTotal": 151,
+      "commitTotal": 152,
       "commitsByMonth": {
-        "2026-12": 22,
+        "2026-12": 23,
         "2026-11": 30,
         "2026-10": 26,
-        "2026-09": 22
+        "2026-09": 21
       },
-      "firstCommit": "2026-09-09T07:21:43Z",
-      "lastCommit": "2026-12-23T14:44:59Z"
+      "firstCommit": "2026-09-10T07:21:10Z",
+      "lastCommit": "2026-12-24T14:45:29Z"
+    },
+    {
+      "name": "storybook-studio",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Art-direct, preview and print illustrated books",
+      "url": "https://github.com/mjbarton712/storybook-studio",
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 2,
+      "createdAt": "2026-12-24T04:39:53Z",
+      "pushedAt": "2026-12-24T04:41:55Z",
+      "updatedAt": "2026-12-24T04:39:55Z",
+      "primaryLanguage": null,
+      "languages": [],
+      "topics": [],
+      "commitTotal": 1,
+      "commitsByMonth": {
+        "2026-12": 1
+      },
+      "firstCommit": "2026-12-24T04:39:52Z",
+      "lastCommit": "2026-12-24T04:39:52Z"
     },
     {
       "name": "mortgage-rate-checker",
