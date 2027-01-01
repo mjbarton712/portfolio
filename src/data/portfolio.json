@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:11:45.178Z",
+  "generatedAt": "2027-01-01T15:43:05.443Z",
   "user": {
     "login": "mjbarton712",
     "name": "Matt Barton",
@@ -11,20 +11,20 @@
     "publicRepos": 17,
     "privateRepos": 34,
     "totalStars": 5,
-    "totalCommits": 1203,
+    "totalCommits": 1213,
     "firstYear": 2019,
     "languages": [
       {
         "name": "TypeScript",
-        "size": 8047724
+        "size": 8203957
       },
       {
         "name": "JavaScript",
-        "size": 2215265
+        "size": 2215273
       },
       {
         "name": "CSS",
-        "size": 410052
+        "size": 417780
       },
       {
         "name": "HTML",
@@ -36,11 +36,11 @@
       },
       {
         "name": "HCL",
-        "size": 79671
+        "size": 89308
       },
       {
         "name": "Shell",
-        "size": 36156
+        "size": 37184
       },
       {
         "name": "Swift",
@@ -62,8 +62,18 @@
   },
   "timeline": [
     {
+      "year": 2027,
+      "created": [],
+      "active": [
+        "mortgage-rate-checker",
+        "ping-autoshop"
+      ],
+      "commits": 2
+    },
+    {
       "year": 2026,
       "created": [
+        "garden-plot",
         "portfolio",
         "storybook-studio",
         "starlight-karaoke",
@@ -76,7 +86,6 @@
         "aiewf-2026",
         "l-systems",
         "aiewf-schedule",
-        "garden-plot",
         "ai-engineer-matt",
         "apartment-search",
         "purpose-forecast",
@@ -85,12 +94,13 @@
         "heidi-tutoring"
       ],
       "active": [
+        "mortgage-rate-checker",
+        "ping-autoshop",
         "culinary-card",
+        "garden-plot",
         "portfolio",
         "christmas-nativity-game",
         "storybook-studio",
-        "mortgage-rate-checker",
-        "ping-autoshop",
         "austin-auto",
         "starlight-karaoke",
         "mac-storage",
@@ -102,7 +112,6 @@
         "aiewf-2026",
         "l-systems",
         "aiewf-schedule",
-        "garden-plot",
         "ai-engineer-matt",
         "apartment-search",
         "purpose-forecast",
@@ -112,14 +121,14 @@
         "rooted-labs-llc",
         "heidi-tutoring"
       ],
-      "commits": 363
+      "commits": 366
     },
     {
       "year": 2025,
       "created": [
+        "mortgage-rate-checker",
         "culinary-card",
         "christmas-nativity-game",
-        "mortgage-rate-checker",
         "breadswater-threads-bloom",
         "web-alchemy-build",
         "chatleaf-cache",
@@ -138,9 +147,9 @@
         "daytrade"
       ],
       "active": [
-        "christmas-nativity-game",
         "mortgage-rate-checker",
         "ping-autoshop",
+        "christmas-nativity-game",
         "austin-auto",
         "retro-time-machine",
         "breadswater-threads-bloom",
@@ -235,13 +244,28 @@
   "changelog": [
     {
       "type": "updated",
+      "repo": "mortgage-rate-checker",
+      "at": "2027-01-01T05:24:37Z"
+    },
+    {
+      "type": "updated",
+      "repo": "ping-autoshop",
+      "at": "2027-01-01T04:41:57Z"
+    },
+    {
+      "type": "updated",
       "repo": "culinary-card",
-      "at": "2026-12-30T19:55:27Z"
+      "at": "2026-12-31T21:00:05Z"
+    },
+    {
+      "type": "updated",
+      "repo": "garden-plot",
+      "at": "2026-12-31T20:48:48Z"
     },
     {
       "type": "updated",
       "repo": "portfolio",
-      "at": "2026-12-30T14:58:27Z"
+      "at": "2026-12-31T15:11:47Z"
     }
   ],
   "repos": [
@@ -257,9 +281,9 @@
       "archived": false,
       "stars": 1,
       "forks": 0,
-      "diskKb": 211547,
+      "diskKb": 211887,
       "createdAt": "2025-11-05T02:14:23Z",
-      "pushedAt": "2026-12-30T19:55:27Z",
+      "pushedAt": "2026-12-31T21:00:05Z",
       "updatedAt": "2026-11-10T21:31:04Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -269,13 +293,13 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 3759883,
-          "pct": 63
+          "size": 3794187,
+          "pct": 64
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 2029703,
+          "size": 2029711,
           "pct": 34
         },
         {
@@ -316,13 +340,13 @@
         }
       ],
       "topics": [],
-      "commitTotal": 503,
+      "commitTotal": 507,
       "commitsByMonth": {
-        "2026-12": 93,
-        "2026-11": 7
+        "2026-12": 97,
+        "2026-11": 3
       },
-      "firstCommit": "2026-11-30T03:41:55Z",
-      "lastCommit": "2026-12-30T19:55:26Z"
+      "firstCommit": "2026-11-30T21:38:29Z",
+      "lastCommit": "2026-12-31T20:55:30Z"
     },
     {
       "name": "christmas-nativity-game",
@@ -634,6 +658,189 @@
       "lastCommit": "2026-10-22T04:31:33Z"
     },
     {
+      "name": "mortgage-rate-checker",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Checks current mortgage interest rate for 30 year mortgage from FRED each week, and sends a Telegram to a bot if the percentage is lower than a given threshold",
+      "url": "https://github.com/mjbarton712/mortgage-rate-checker",
+      "homepage": null,
+      "private": false,
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "diskKb": 45,
+      "createdAt": "2025-03-23T16:14:14Z",
+      "pushedAt": "2027-01-01T05:24:37Z",
+      "updatedAt": "2026-11-01T04:27:11Z",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 2103,
+          "pct": 100
+        }
+      ],
+      "topics": [],
+      "commitTotal": 55,
+      "commitsByMonth": {
+        "2027-01": 1,
+        "2026-12": 1,
+        "2026-11": 1,
+        "2026-10": 1,
+        "2026-09": 1,
+        "2026-08": 1,
+        "2026-07": 1,
+        "2026-06": 1,
+        "2026-05": 1,
+        "2026-04": 1,
+        "2026-03": 1,
+        "2026-02": 1,
+        "2026-01": 1,
+        "2025-12": 1,
+        "2025-11": 1,
+        "2025-10": 1,
+        "2025-09": 1,
+        "2025-08": 1,
+        "2025-07": 1,
+        "2025-06": 1,
+        "2025-05": 1,
+        "2025-04": 4,
+        "2025-03": 30
+      },
+      "firstCommit": "2025-03-23T16:14:14Z",
+      "lastCommit": "2027-01-01T05:24:36Z"
+    },
+    {
+      "name": "ping-autoshop",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Ping autoshop database in supabase to prevent it from pausing",
+      "url": "https://github.com/mjbarton712/ping-autoshop",
+      "homepage": null,
+      "private": true,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 26,
+      "createdAt": "2024-12-24T04:15:46Z",
+      "pushedAt": "2027-01-01T04:41:57Z",
+      "updatedAt": "2026-11-06T20:05:43Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 1808,
+          "pct": 100
+        }
+      ],
+      "topics": [],
+      "commitTotal": 39,
+      "commitsByMonth": {
+        "2027-01": 1,
+        "2026-12": 1,
+        "2026-11": 2,
+        "2026-10": 1,
+        "2026-09": 1,
+        "2026-08": 1,
+        "2026-07": 1,
+        "2026-06": 1,
+        "2026-05": 3,
+        "2026-04": 1,
+        "2026-03": 1,
+        "2026-02": 1,
+        "2026-01": 1,
+        "2025-12": 1,
+        "2025-11": 1,
+        "2025-10": 3,
+        "2025-09": 1,
+        "2025-08": 1,
+        "2025-07": 1,
+        "2025-06": 1,
+        "2025-05": 1,
+        "2025-04": 2,
+        "2024-12": 11
+      },
+      "firstCommit": "2024-12-24T04:15:47Z",
+      "lastCommit": "2027-01-01T04:41:56Z"
+    },
+    {
+      "name": "garden-plot",
+      "featured": false,
+      "emoji": null,
+      "tagline": null,
+      "description": "Interactive garden planner for bed layouts, companion pairings, and plant spacing",
+      "url": "https://github.com/mjbarton712/garden-plot",
+      "homepage": "https://garden-plot-swart.vercel.app",
+      "private": true,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "diskKb": 170,
+      "createdAt": "2026-07-07T22:10:24Z",
+      "pushedAt": "2026-12-31T20:48:48Z",
+      "updatedAt": "2026-08-09T18:40:13Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 203774,
+          "pct": 78
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 46097,
+          "pct": 18
+        },
+        {
+          "name": "HCL",
+          "color": "#844FBA",
+          "size": 9637,
+          "pct": 4
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 1028,
+          "pct": 0
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 616,
+          "pct": 0
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 363,
+          "pct": 0
+        }
+      ],
+      "topics": [],
+      "commitTotal": 4,
+      "commitsByMonth": {
+        "2026-12": 3,
+        "2026-07": 1
+      },
+      "firstCommit": "2026-07-07T22:10:07Z",
+      "lastCommit": "2026-12-31T20:48:45Z"
+    },
+    {
       "name": "portfolio",
       "featured": false,
       "emoji": null,
@@ -645,9 +852,9 @@
       "archived": false,
       "stars": 0,
       "forks": 0,
-      "diskKb": 220,
+      "diskKb": 221,
       "createdAt": "2026-07-25T12:59:53Z",
-      "pushedAt": "2026-12-30T14:58:27Z",
+      "pushedAt": "2026-12-31T15:11:47Z",
       "updatedAt": "2026-11-12T16:54:49Z",
       "primaryLanguage": {
         "name": "TypeScript",
@@ -674,15 +881,15 @@
         }
       ],
       "topics": [],
-      "commitTotal": 158,
+      "commitTotal": 159,
       "commitsByMonth": {
-        "2026-12": 29,
+        "2026-12": 30,
         "2026-11": 30,
         "2026-10": 26,
-        "2026-09": 15
+        "2026-09": 14
       },
-      "firstCommit": "2026-09-16T07:22:40Z",
-      "lastCommit": "2026-12-30T14:58:25Z"
+      "firstCommit": "2026-09-17T07:23:29Z",
+      "lastCommit": "2026-12-31T15:11:45Z"
     },
     {
       "name": "storybook-studio",
@@ -709,120 +916,6 @@
       },
       "firstCommit": "2026-12-24T04:39:52Z",
       "lastCommit": "2026-12-24T04:39:52Z"
-    },
-    {
-      "name": "mortgage-rate-checker",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Checks current mortgage interest rate for 30 year mortgage from FRED each week, and sends a Telegram to a bot if the percentage is lower than a given threshold",
-      "url": "https://github.com/mjbarton712/mortgage-rate-checker",
-      "homepage": null,
-      "private": false,
-      "archived": false,
-      "stars": 1,
-      "forks": 0,
-      "diskKb": 44,
-      "createdAt": "2025-03-23T16:14:14Z",
-      "pushedAt": "2026-12-01T14:18:29Z",
-      "updatedAt": "2026-11-01T04:27:11Z",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 2103,
-          "pct": 100
-        }
-      ],
-      "topics": [],
-      "commitTotal": 54,
-      "commitsByMonth": {
-        "2026-12": 1,
-        "2026-11": 1,
-        "2026-10": 1,
-        "2026-09": 1,
-        "2026-08": 1,
-        "2026-07": 1,
-        "2026-06": 1,
-        "2026-05": 1,
-        "2026-04": 1,
-        "2026-03": 1,
-        "2026-02": 1,
-        "2026-01": 1,
-        "2025-12": 1,
-        "2025-11": 1,
-        "2025-10": 1,
-        "2025-09": 1,
-        "2025-08": 1,
-        "2025-07": 1,
-        "2025-06": 1,
-        "2025-05": 1,
-        "2025-04": 4,
-        "2025-03": 30
-      },
-      "firstCommit": "2025-03-23T16:14:14Z",
-      "lastCommit": "2026-12-01T14:18:28Z"
-    },
-    {
-      "name": "ping-autoshop",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Ping autoshop database in supabase to prevent it from pausing",
-      "url": "https://github.com/mjbarton712/ping-autoshop",
-      "homepage": null,
-      "private": true,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 26,
-      "createdAt": "2024-12-24T04:15:46Z",
-      "pushedAt": "2026-12-01T13:08:19Z",
-      "updatedAt": "2026-11-06T20:05:43Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 1808,
-          "pct": 100
-        }
-      ],
-      "topics": [],
-      "commitTotal": 38,
-      "commitsByMonth": {
-        "2026-12": 1,
-        "2026-11": 2,
-        "2026-10": 1,
-        "2026-09": 1,
-        "2026-08": 1,
-        "2026-07": 1,
-        "2026-06": 1,
-        "2026-05": 3,
-        "2026-04": 1,
-        "2026-03": 1,
-        "2026-02": 1,
-        "2026-01": 1,
-        "2025-12": 1,
-        "2025-11": 1,
-        "2025-10": 3,
-        "2025-09": 1,
-        "2025-08": 1,
-        "2025-07": 1,
-        "2025-06": 1,
-        "2025-05": 1,
-        "2025-04": 2,
-        "2024-12": 11
-      },
-      "firstCommit": "2024-12-24T04:15:47Z",
-      "lastCommit": "2026-12-01T13:08:18Z"
     },
     {
       "name": "starlight-karaoke",
@@ -1227,60 +1320,6 @@
       },
       "firstCommit": "2026-06-28T17:39:01Z",
       "lastCommit": "2026-07-07T22:09:47Z"
-    },
-    {
-      "name": "garden-plot",
-      "featured": false,
-      "emoji": null,
-      "tagline": null,
-      "description": "Interactive garden planner for bed layouts, companion pairings, and plant spacing",
-      "url": "https://github.com/mjbarton712/garden-plot",
-      "homepage": "https://garden-plot-swart.vercel.app",
-      "private": true,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "diskKb": 104,
-      "createdAt": "2026-07-07T22:10:24Z",
-      "pushedAt": "2026-11-06T20:14:21Z",
-      "updatedAt": "2026-08-09T18:40:13Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 81845,
-          "pct": 68
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 38369,
-          "pct": 32
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 616,
-          "pct": 1
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "size": 363,
-          "pct": 0
-        }
-      ],
-      "topics": [],
-      "commitTotal": 1,
-      "commitsByMonth": {
-        "2026-07": 1
-      },
-      "firstCommit": "2026-07-07T22:10:07Z",
-      "lastCommit": "2026-07-07T22:10:07Z"
     },
     {
       "name": "ai-engineer-matt",
